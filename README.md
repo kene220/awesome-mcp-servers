@@ -95,6 +95,7 @@ A curated list of awesome Model Context Protocol (MCP) servers. MCP is an open p
 
 ## Tools & Utilities
 
+- [x402 & Remote MCP Agent API Inspector](https://github.com/kene220/x402-agent-inspector) - Free live browser & JSON API debugger for Remote Streamable HTTP `/mcp` servers and x402 v2 pay-per-call APIs on Cloudflare Workers.
 See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to help manage, configure, and work with MCP servers.
 
 <br />
@@ -240,6 +241,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 ## 🗺️ <a name="location-services"></a>Location Services
 
+- [GeoLogistics & Travel Intelligence](https://github.com/kene220/x402-geologistics-intel) - Hosted Remote Streamable HTTP `/mcp` & stdio MCP server for forward/reverse geocoding, OSRM road routes & stop matrices, air quality, marine swell, flood/seismic proximity, and 110+ country holidays (x402 USDC).
 > Geographic and location-based services integration. Enables access to mapping data, directions, and place information.
 
 - <img src="https://campertunity.com/assets/icon/favicon.ico" height="14"/> [Campertunity](https://github.com/campertunity/mcp-server) - Search campgrounds around the world on campertunity, check availability, and provide booking links
@@ -335,6 +337,8 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 ## 💹 <a name="finance"></a>Finance
 
+- [EastAsia Pulse & Web Intelligence](https://github.com/kene220/x402-eastasia-pulse) - Hosted Remote Streamable HTTP `/mcp` & stdio MCP server for China/East Asia finance flash, CN/HK/US stock quotes, TapTap CN, Steam, Asia FX, Crypto-CNY, and CJK web extraction (x402 USDC).
+- [GovFin & Regulatory Risk Intelligence](https://github.com/kene220/x402-macrofin-intel) - Hosted Remote Streamable HTTP `/mcp` & stdio MCP server for SEC EDGAR filings & XBRL financials, US Treasury rates, World Bank macro, US Federal Register, OpenFDA recalls, and ClinicalTrials.gov v2 (x402 USDC).
 > Financial data and cryptocurrency information services.
 
 - <img src="https://docs.octagonagents.com/logo.svg" alt="Octagon Logo" height="14"/> [Octagon](https://github.com/OctagonAI/octagon-mcp-server)<sup><sup>⭐</sup></sup> - Deliver real-time market intelligence with extensive private and public market data.
@@ -380,6 +384,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 ## 💻 <a name="development-tools"></a>Development Tools
 
+- [DevScout & Web Audit Intelligence](https://github.com/kene220/x402-devscout-intel) - Hosted Remote Streamable HTTP `/mcp` & stdio MCP server for npm/PyPI/crates.io metrics, Google OSV.dev CVE audits, Hacker News, arXiv, GitHub stats, DNS/SPF/DMARC/RDAP, SEO audits, and tech-stack detection (x402 USDC).
 > Tools and servers that assist with software development workflows. Enables integration with development-related services and APIs.
 
 - <img src="https://www.svgrepo.com/show/107853/uranus.svg" height="14"/> [CentralMind/Gateway](https://github.com/centralmind/gateway) - MCP and MCP SSE Server that automatically generate production ready API based on database schema and data. Supports PostgreSQL, Clickhouse, MySQL, Snowflake, BigQuery, Supabase
